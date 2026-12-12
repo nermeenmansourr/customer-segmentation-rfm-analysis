@@ -1,4 +1,4 @@
-# [Project Title — e.g., Customer Segmentation Analysis]
+# customer-segmentation-rfm-analysis
 
 ## Goal of the Project
  The purpose of this project is to conduct a Customer Segmentation Analysis for an Automobile bike Company. using an RFM (Recency, Frequency, Monetary) Model. RFM analysis groups customers based on their historical purchase behavior into 11 distinct segments to identify high-value targets and strategies to grow revenue.
