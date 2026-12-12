@@ -8,12 +8,13 @@
 
 If GitHub fails to render the Jupyter Notebooks, you can view them via nbviewer:
 
-- [`notebooks/DQA and Data Cleaning Customer Address.ipynb`]([nbviewer or GitHub URL])
-- [`notebooks/DQA and Data Cleaning NewCustomerList.ipynb`]([nbviewer or GitHub URL])
-- [`notebooks/DQA_and_Data_Cleaning_CustomerDemographic.ipynb`]([nbviewer or GitHub URL])
-- [`notebooks/DQA_and_Data_Cleaning_Transactions.ipynb`]([nbviewer or GitHub URL])
-- [`notebooks/Exploratory_Data_Analysis_.ipynb`]([nbviewer or GitHub URL])
-- [`notebooks/RFM_analysis.ipynb`]([nbviewer or GitHub URL])
+- [`DQA and Data Cleaning Customer Address.ipynb`](notebooks/DQA%20and%20Data%20Cleaning%20Customer%20Address.ipynb)
+- [`DQA and Data Cleaning NewCustomerList.ipynb`](notebooks/DQA%20and%20Data%20Cleaning%20NewCustomerList.ipynb)
+- [`DQA_and_Data_Cleaning_CustomerDemographic.ipynb`](notebooks/DQA_and_Data_Cleaning_CustomerDemographic.ipynb)
+- [`DQA_and_Data_Cleaning_Transactions.ipynb`](notebooks/DQA_and_Data_Cleaning_Transactions.ipynb)
+- [`Exploratory_Data_Analysis_.ipynb`](notebooks/Exploratory_Data_Analysis_.ipynb)
+- [`RFM_analysis.ipynb`](notebooks/RFM_analysis.ipynb)
+
 ## Analysis Approach
 
 ### 1. Data Quality Assessment and Data Cleaning
@@ -50,29 +51,29 @@ In the data cleaning step the data quality of the following datasets were first 
   - The largest share of new customers is in the **40–49** age group (~230 customers).
   - The **18–29**, **50–59**, and **60–69** brackets are evenly distributed (~168–172 customers each).
   - There is a noticeable dip in the **30–39** age group (~100 customers), making it the smallest bracket, while **70+** accounts for ~135 customers.
-  - [data%20visualization/New%20Customers%20Age%20Distribution.PNG]
+    <img src="data%20visualization/New%20Customers%20Age%20Distribution.PNG" height="400" align="middle"><br> 
 
 - **Bike Purchases over the Last 3 Years by Gender**
   - Purchases are nearly evenly split between genders, with **Female** customers accounting for slightly more purchases (~50.4%) than **Male** customers (~49.6%).
-  - [data%20visualization/Female%20vs%20Male%20Bike%20Purchases.PNG]
+  - <img src="data%20visualization/Female%20vs%20Male%20Bike%20Purchases.PNG" height="400" align="middle"><br> 
 
 - **New Customers Job Industry Distribution**
   - **Financial Services** (~201) and **Manufacturing** (~199) are the top industries for new customers, followed by **Health** (~152).
   - **Telecommunications** (~25) and **Agriculture** (~26) represent the smallest shares, alongside **Entertainment** and **IT** (~36 each).
-  - [data%20visualization/New%20Customers%20-%20Job%20Industry%20Customer%20Distribution.PNG]
+  - <img src="data%20visualization/New%20Customers%20-%20Job%20Industry%20Customer%20Distribution.PNG" height="400" align="middle"><br> 
 
 - **Wealth Segmentation by Age Group (Old vs. New Customers)**
   - Across all age groups in both datasets, **Mass Customer** is consistently the largest wealth segment, peaking sharply in the **40–49** bracket (~3,430 old customers and ~121 new customers).
   - Among **Old Customers**, **High Net Worth** slightly outnumbers **Affluent Customer** in ages 30–69, whereas **Affluent Customer** leads slightly in **18–29**; very few existing customers fall in the **70+** group.
   - Among **New Customers**, **Affluent Customer** outnumbers **High Net Worth** in the **18–29**, **40–49**, and **50–59** brackets, while **High Net Worth** leads in **30–39**, **60–69**, and **70+**.
-  - [data%20visualization/Old%20Customers%20-%20Wealth%20Segmentation%20by%20Age%20Group.PNG]
-  - [data%20visualization/New%20Customers%20-%20Wealth%20Segmentation%20by%20Age%20Group.PNG]
+    <img src="data%20visualization/Old%20Customers%20-%20Wealth%20Segmentation%20by%20Age%20Group.PNG" height="400" align="middle"><br>
+     <img src="data%20visualization/New%20Customers%20-%20Wealth%20Segmentation%20by%20Age%20Group.PNG" height="400" align="middle"><br> 
 
 - **Car Ownership by State**
   - **New South Wales (NSW)** has the largest customer base overall, with slightly more customers owning a car (~930) than not (~890).
   - **Queensland (QLD)** is nearly even between car owners and non-owners (~360 each).
   - **Victoria (VIC)** has slightly more customers who do not own a car (~430) than those who do (~420).
-  - [data%20visualization/Car%20Owners%20by%20State.PNG]
+  -  <img src="data%20visualization/Car%20Owners%20by%20State.PNG" height="400" align="middle"><br> 
 
 ### 3. RFM Analysis and Customer Segmentation
 
@@ -92,7 +93,7 @@ Customers were segmented into **11 groups** based on Recency, Frequency, and Mon
 
 **Evasive Customer** and **High Risk Customer** make up the largest segments, whereas **Platinum Customer** and **Very Loyal** represent the smallest, highest-value tiers.
 
-[data%20visualization/Number%20of%20Customers%20by%20Customer%20Segment.PNG]
+ <img src="data%20visualization/Number%20of%20Customers%20by%20Customer%20Segment.PNG" height="400" align="middle"><br> 
 
 ### 4. RFM Visual Analysis
 
