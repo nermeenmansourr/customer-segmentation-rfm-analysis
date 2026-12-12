@@ -22,7 +22,7 @@ If GitHub fails to render the Jupyter Notebooks, you can view them via nbviewer:
 Before exploratory analysis and modeling, each dataset was assessed for missing values, data type mismatches, formatting inconsistencies, outliers, and duplicates.
 In the data cleaning step the data quality of the following datasets were first assesed. After a data quality assessment the following data quality issues was observed and the necessary process to mitigate the issue was followed :
 - <b>CustomerDemographics.xlsx</b> :
-- 
+  
   - 1 Irrelevent column was present and such columns were dropped from the dataset.
   - There were 5 columns were Missing values were present. For such columns based on the volumne of the missing values either the records were dropped or appropiate values were imputed at places of missing values
   - For gender column there was no standardisation of data. Based on the values available the column data was standardised to remove data inconsistency.
