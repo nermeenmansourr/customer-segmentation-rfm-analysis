@@ -97,7 +97,7 @@ Customers were segmented into **11 groups** based on Recency, Frequency, and Mon
 ### 4. RFM Visual Analysis
 
 - **Recency vs. Monetary:** Customers who purchased more recently (lower recency days) generate substantially higher monetary value—reaching up to ~\$11,700—while spend drops steadily as days since last purchase increase.
-  - [data%20visualization/Recency%20vs%20Monetary.PNG]
+ <img src="data%20visualization/Recency%20vs%20Monetary.PNG" height="400" align="middle"><br> 
 
 - **Frequency vs. Monetary:** There is a strong positive correlation between purchase frequency and total spend, with median monetary value rising from under \$500 (1 purchase) to roughly \$6,500–\$6,800 (12–14 purchases).
  <img src="data%20visualization/Frequency%20vs%20Monetary.PNG" height="400" align="middle"><br> 
