@@ -100,7 +100,7 @@ Customers were segmented into **11 groups** based on Recency, Frequency, and Mon
   - [data%20visualization/Recency%20vs%20Monetary.PNG]
 
 - **Frequency vs. Monetary:** There is a strong positive correlation between purchase frequency and total spend, with median monetary value rising from under \$500 (1 purchase) to roughly \$6,500–\$6,800 (12–14 purchases).
-  - [data%20visualization/Frequency%20vs%20Monetary.PNG]
+ <img src="data%20visualization/Frequency%20vs%20Monetary.PNG" height="400" align="middle"><br> 
 
 
 ## Datasets Used
@@ -113,11 +113,9 @@ The datasets used include:
 
 ## Tools and Technologies Used
 
-- **Python (`[3.x.x]`):** Data Quality Assessment, Data Cleaning, RFM Modeling, and Exploratory Data Analysis using `pandas`, `numpy`, `matplotlib`, and `seaborn`.
+- **Python (`[3.15.3]`):** Data Quality Assessment, Data Cleaning, RFM Modeling, and Exploratory Data Analysis using `pandas`, `numpy`, `matplotlib`, and `seaborn`.
 
 ## Author
-## Author
-
 **Nermeen Mansour**
 [GitHub](https://github.com/nermeenmansourr) ·[LinkedIn](www.linkedin.com/in/nermeen-mansour-643180223
 ) · [Email](nermeenmansour61@gmail.com)
