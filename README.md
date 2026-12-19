@@ -51,6 +51,7 @@ In the data cleaning step the data quality of the following datasets were first 
   - The largest share of new customers is in the **40–49** age group (~230 customers).
   - The **18–29**, **50–59**, and **60–69** brackets are evenly distributed (~168–172 customers each).
   - There is a noticeable dip in the **30–39** age group (~100 customers), making it the smallest bracket, while **70+** accounts for ~135 customers.
+    
     <img src="data%20visualization/New%20Customers%20Age%20Distribution.PNG" height="400" align="middle"><br> 
 
 - **Bike Purchases over the Last 3 Years by Gender**
